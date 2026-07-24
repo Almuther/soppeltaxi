@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="no" dir="ltr">
 <head>
     <meta charset="UTF-8">
@@ -15,10 +15,9 @@
                     colors: { 
                         brand: { 
                             blue: '#3B82F6', 
-                            green: '#10B981', 
-                            accent: '#F59E0B', 
-                            bg: '#0F172A', 
-                            card: '#1E293B', 
+                            green: '#00e5a3', 
+                            bg: '#0B1120', 
+                            card: '#0f172a', 
                             textMain: '#F8FAFC', 
                             textMuted: '#94A3B8' 
                         } 
@@ -30,20 +29,16 @@
 </head>
 <body class="bg-brand-bg text-brand-textMuted flex flex-col min-h-screen relative overflow-x-hidden">
 
-    <!-- Ambient Glow for Form -->
-    <div class="absolute top-[30%] left-[20%] w-[500px] h-[500px] bg-brand-blue rounded-full mix-blend-screen filter blur-[150px] opacity-10 pointer-events-none z-0"></div>
-    <div class="absolute bottom-[-10%] right-[-10%] w-[400px] h-[400px] bg-brand-green rounded-full mix-blend-screen filter blur-[150px] opacity-10 pointer-events-none z-0"></div>
-
     <!-- Header -->
-    <header class="bg-brand-bg/80 backdrop-blur-md border-b border-slate-800/50 py-6 text-center relative z-10 w-full fixed top-0 transition-all duration-300" id="main-header">
+    <header class="bg-brand-bg/90 backdrop-blur-md border-b border-slate-800/60 py-6 text-center relative z-10 w-full fixed top-0 transition-all duration-300" id="main-header">
         <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
             <a href="index.html" class="flex items-center gap-2 relative z-10">
                 <div class="bg-brand-blue text-white p-2 rounded-lg shadow-[0_0_15px_rgba(59,130,246,0.5)]">
                     <i class="fa-solid fa-truck-fast text-xl"></i>
                 </div>
-                <span class="font-extrabold text-2xl tracking-tight text-brand-textMain hidden sm:block">Søppel<span class="text-brand-green">taxi</span></span>
+                <span class="font-extrabold text-2xl tracking-tight text-brand-textMain hidden sm:block">Søppel<span class="text-[#00e5a3]">taxi</span></span>
             </a>
-            <a href="index.html" class="text-brand-blue font-bold text-lg hover:text-white hover:drop-shadow-[0_0_8px_rgba(59,130,246,0.8)] transition flex items-center gap-2">
+            <a href="index.html" class="text-brand-blue font-bold text-lg hover:text-white transition flex items-center gap-2">
                 <i class="fa-solid fa-arrow-left"></i> Tilbake til Hjem
             </a>
         </div>
@@ -52,36 +47,36 @@
     <!-- Main Content -->
     <main class="flex-grow pt-32 pb-20 relative z-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16 fade-in-up">
-                <h1 class="text-4xl font-extrabold text-brand-textMain mb-4 drop-shadow-[0_0_10px_rgba(255,255,255,0.1)]">Kontakt Oss</h1>
-                <p class="text-brand-textMuted max-w-xl mx-auto">Fyll ut skjemaet under for et uforpliktende tilbud. Vi svarer vanligvis innen kort tid.</p>
+            <div class="text-center mb-12 fade-in-up">
+                <h1 class="text-4xl font-extrabold text-white mb-3">Kontakt Oss</h1>
+                <p class="text-slate-400 max-w-xl mx-auto text-sm sm:text-base">Fyll ut skjemaet under for et uforpliktende tilbud. Vi svarer vanligvis innen kort tid.</p>
             </div>
 
-            <div class="flex flex-col lg:flex-row gap-12 max-w-5xl mx-auto fade-in-up delay-200">
+            <div class="flex flex-col lg:flex-row gap-8 max-w-5xl mx-auto fade-in-up">
                 
-                <!-- Glowing Form Container -->
-                <div class="lg:w-2/3 bg-brand-card p-8 md:p-10 rounded-2xl border border-slate-700 shadow-[0_0_40px_rgba(0,0,0,0.5)] relative group">
-                    <!-- Glow Border Effect -->
-                    <div class="absolute -inset-0.5 bg-gradient-to-r from-brand-blue to-brand-green rounded-2xl blur opacity-20 pointer-events-none group-hover:opacity-30 transition duration-500"></div>
-                    
-                    <h2 class="text-2xl font-bold text-brand-textMain mb-6 relative z-10">Be om tilbud</h2>
+                <!-- Form Container -->
+                <div class="lg:w-2/3 bg-[#0d1527] p-6 sm:p-10 rounded-2xl border border-slate-800 shadow-2xl relative">
+                    <h2 class="text-2xl font-bold text-white mb-8">Be om tilbud</h2>
                     
                     <!-- Formspree Contact Form -->
-                    <form action="https://formspree.io/f/mjgnadln" method="POST" id="contact-form" class="space-y-6 relative z-10">
-                        <div class="grid md:grid-cols-2 gap-6">
-                            <div>
-                                <label for="name" class="block text-sm font-medium text-brand-textMuted mb-2">Navn <span class="text-red-500">*</span></label>
-                                <input type="text" id="name" name="name" required class="w-full px-4 py-3 bg-brand-bg text-white rounded-lg border border-slate-600 focus:ring-2 focus:ring-brand-blue focus:border-transparent outline-none transition focus:shadow-[0_0_15px_rgba(59,130,246,0.4)]" placeholder="Ola Nordmann">
-                            </div>
-                            <div>
-                                <label for="phone" class="block text-sm font-medium text-brand-textMuted mb-2">Telefon <span class="text-red-500">*</span></label>
-                                <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 bg-brand-bg text-white rounded-lg border border-slate-600 focus:ring-2 focus:ring-brand-blue focus:border-transparent outline-none transition focus:shadow-[0_0_15px_rgba(59,130,246,0.4)]" placeholder="+47 00 00 00 00">
-                            </div>
+                    <form action="https://formspree.io/f/mjgnadln" method="POST" id="contact-form" class="space-y-6">
+                        
+                        <!-- Fullt Navn -->
+                        <div>
+                            <label for="name" class="block text-sm font-bold text-white mb-2">Fullt Navn <span class="text-red-500">*</span></label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3.5 bg-[#131c2e] text-white rounded-xl border border-slate-700/80 focus:ring-2 focus:ring-[#00e5a3] focus:border-transparent outline-none transition placeholder-slate-500 text-sm" placeholder="Skriv inn ditt fulle navn...">
                         </div>
                         
+                        <!-- E-postadresse (تم التعديل هنا) -->
                         <div>
-                            <label for="service" class="block text-sm font-medium text-brand-textMuted mb-2">Hvilken tjeneste gjelder det?</label>
-                            <select id="service" name="service" class="w-full px-4 py-3 bg-brand-bg text-white rounded-lg border border-slate-600 focus:ring-2 focus:ring-brand-blue focus:border-transparent outline-none transition focus:shadow-[0_0_15px_rgba(59,130,246,0.4)]">
+                            <label for="email" class="block text-sm font-bold text-white mb-2">E-postadresse <span class="text-red-500">*</span></label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3.5 bg-[#131c2e] text-white rounded-xl border border-slate-700/80 focus:ring-2 focus:ring-[#00e5a3] focus:border-transparent outline-none transition placeholder-slate-500 text-sm" placeholder="navn@domene.no">
+                        </div>
+
+                        <!-- Tjeneste -->
+                        <div>
+                            <label for="service" class="block text-sm font-bold text-white mb-2">Velg Tjeneste</label>
+                            <select id="service" name="service" class="w-full px-4 py-3.5 bg-[#131c2e] text-white rounded-xl border border-slate-700/80 focus:ring-2 focus:ring-[#00e5a3] focus:border-transparent outline-none transition text-sm text-white">
                                 <option value="Dødsbospesialisten">Dødsbospesialisten (Hovedtjeneste)</option>
                                 <option value="Søppeltaxi">Søppeltaxi</option>
                                 <option value="Fjerning av avfall">Fjerning av avfall</option>
@@ -90,41 +85,43 @@
                             </select>
                         </div>
                         
+                        <!-- Melding -->
                         <div>
-                            <label for="message" class="block text-sm font-medium text-brand-textMuted mb-2">Melding <span class="text-red-500">*</span></label>
-                            <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 bg-brand-bg text-white rounded-lg border border-slate-600 focus:ring-2 focus:ring-brand-blue focus:border-transparent outline-none transition focus:shadow-[0_0_15px_rgba(59,130,246,0.4)]" placeholder="Beskriv kort hva du trenger hjelp til, gjerne med adresse og omfang..."></textarea>
+                            <label for="message" class="block text-sm font-bold text-white mb-2">Melding og detaljer <span class="text-red-500">*</span></label>
+                            <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3.5 bg-[#131c2e] text-white rounded-xl border border-slate-700/80 focus:ring-2 focus:ring-[#00e5a3] focus:border-transparent outline-none transition placeholder-slate-500 text-sm resize-y" placeholder="Beskriv kort hva du trenger hjelp til, adresse og omfang..."></textarea>
                         </div>
                         
-                        <button type="submit" class="w-full bg-brand-blue hover:bg-blue-500 text-white font-bold py-4 rounded-lg transition shadow-[0_0_20px_rgba(59,130,246,0.4)] hover:shadow-[0_0_30px_rgba(59,130,246,0.7)] flex justify-center items-center gap-2">
+                        <!-- Submit Button -->
+                        <button type="submit" class="w-full bg-[#00e5a3] hover:bg-[#00c88f] text-slate-950 font-extrabold py-4 rounded-xl transition-all duration-200 shadow-lg shadow-[#00e5a3]/20 flex justify-center items-center gap-2 text-base">
                             Send Forespørsel <i class="fa-solid fa-paper-plane"></i>
                         </button>
                     </form>
                 </div>
 
                 <!-- Contact Info Sidebar -->
-                <div class="lg:w-1/3 space-y-8">
-                    <div class="bg-brand-bg border border-slate-700 text-white p-8 rounded-2xl shadow-[0_0_20px_rgba(0,0,0,0.5)]">
-                        <h3 class="text-xl font-bold mb-6 drop-shadow-[0_0_5px_rgba(255,255,255,0.3)]">Vår Informasjon</h3>
+                <div class="lg:w-1/3 space-y-6">
+                    <div class="bg-[#0d1527] border border-slate-800 text-white p-8 rounded-2xl shadow-2xl">
+                        <h3 class="text-xl font-bold mb-6 text-white">Vår Informasjon</h3>
                         <ul class="space-y-6">
-                            <li class="flex items-start gap-4 group">
-                                <div class="bg-brand-card p-3 rounded-full text-brand-blue shadow-[0_0_10px_rgba(59,130,246,0.3)] group-hover:shadow-[0_0_15px_rgba(59,130,246,0.6)] transition"><i class="fa-solid fa-phone"></i></div>
+                            <li class="flex items-start gap-4">
+                                <div class="bg-[#131c2e] p-3 rounded-xl text-brand-blue border border-slate-700/50"><i class="fa-solid fa-phone"></i></div>
                                 <div>
-                                    <p class="text-sm text-brand-textMuted">Ring oss 24/7</p>
-                                    <a href="tel:+4747183236" class="font-bold hover:text-brand-blue transition">+47 471 83 236</a>
+                                    <p class="text-xs text-slate-400">Ring oss 24/7</p>
+                                    <a href="tel:+4747183236" class="font-bold hover:text-brand-blue transition text-sm">+47 471 83 236</a>
                                 </div>
                             </li>
-                            <li class="flex items-start gap-4 group">
-                                <div class="bg-brand-card p-3 rounded-full text-brand-green shadow-[0_0_10px_rgba(16,185,129,0.3)] group-hover:shadow-[0_0_15px_rgba(16,185,129,0.6)] transition"><i class="fa-solid fa-envelope"></i></div>
+                            <li class="flex items-start gap-4">
+                                <div class="bg-[#131c2e] p-3 rounded-xl text-[#00e5a3] border border-slate-700/50"><i class="fa-solid fa-envelope"></i></div>
                                 <div>
-                                    <p class="text-sm text-brand-textMuted">Send oss en e-post</p>
-                                    <a href="mailto:ahmad.sakan1995@gmail.com" class="font-bold hover:text-brand-green transition">ahmad.sakan1995@gmail.com</a>
+                                    <p class="text-xs text-slate-400">Send oss en e-post</p>
+                                    <a href="mailto:ahmad.sakan1995@gmail.com" class="font-bold hover:text-[#00e5a3] transition text-sm break-all">ahmad.sakan1995@gmail.com</a>
                                 </div>
                             </li>
-                            <li class="flex items-start gap-4 group">
-                                <div class="bg-brand-card p-3 rounded-full text-brand-accent shadow-[0_0_10px_rgba(245,158,11,0.3)] group-hover:shadow-[0_0_15px_rgba(245,158,11,0.6)] transition"><i class="fa-solid fa-location-dot"></i></div>
+                            <li class="flex items-start gap-4">
+                                <div class="bg-[#131c2e] p-3 rounded-xl text-amber-400 border border-slate-700/50"><i class="fa-solid fa-location-dot"></i></div>
                                 <div>
-                                    <p class="text-sm text-brand-textMuted">Besøksadresse</p>
-                                    <p class="font-bold">Storgata 1, 0155 Oslo</p>
+                                    <p class="text-xs text-slate-400">Besøksadresse</p>
+                                    <p class="font-bold text-sm">Storgata 1, 0155 Oslo</p>
                                 </div>
                             </li>
                         </ul>
@@ -135,9 +132,9 @@
         </div>
     </main>
 
-    <!-- Simple Footer -->
-    <footer class="bg-[#0b1120] text-slate-400 py-8 text-center border-t border-slate-800 relative z-10 mt-auto">
-        <p class="text-sm">&copy; 2026 Søppeltaxi Norge. Med enerett.</p>
+    <!-- Footer -->
+    <footer class="bg-[#070c18] text-slate-500 py-6 text-center border-t border-slate-800/80 relative z-10 mt-auto">
+        <p class="text-xs">&copy; 2026 Søppeltaxi Norge. Med enerett.</p>
     </footer>
 
     <script src="script.js"></script>
